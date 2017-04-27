@@ -1,5 +1,3 @@
-# Table of Contents
-
 ## The Pipeline
 * IDE Setup
   * Android Studio
