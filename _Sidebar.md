@@ -1,6 +1,6 @@
 ## The Pipeline
 * IDE Setup
-  * Android Studio
+  * [Android Studio](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Setting-up-Android-Studio)
   * X Code
 * Github
 * Jenkins Installation
