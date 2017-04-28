@@ -4,7 +4,7 @@
   * X Code
 * Github
 * Jenkins Installation
-  * [New Android project](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/New-Android-project)
+  * [New Android project](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/New-Android-project-with-Jenkins)
   * New iOS project
   * Webhooks
 * Tests
