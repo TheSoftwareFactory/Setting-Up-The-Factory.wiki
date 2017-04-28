@@ -12,4 +12,6 @@
   * Integrating test reports into Jenkins
 
 ## Radiators
-**FILL ME**
+* GitHub Radiator
+* Build Radiator
+* Test Radiator
