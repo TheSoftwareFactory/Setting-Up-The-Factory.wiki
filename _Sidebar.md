@@ -12,6 +12,6 @@
   * Integrating test reports into Jenkins
 
 ## Radiators
-* GitHub Radiator
+* [GitHub Radiator](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/GitHub-Radiator)
 * Build Radiator
 * Test Radiator
