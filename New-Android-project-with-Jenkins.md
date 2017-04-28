@@ -1,7 +1,7 @@
 Setting up an automatic build in Jenkins for an Android project is quite straightforward. Before starting, make sure that you have properly installed Jenkins and Docker. And it is advisable that you open [this](https://github.com/semihiseri/cautious-happiness) and [this](https://github.com/El-khamis/ButtonGame) repositories in a separate tab as example cases.
 
 ## Extra files
-To simplify the Jenkins configuration process and make this configuration editable without having to use Jenkins interface, two shell script files are introduced. These are `kedi.sh` and `build.sh`. The idea is that, Jenkins calls `kedi.sh` to start Docker to run `build.sh`. 
+To simplify the Jenkins configuration process and make this configuration editable without having to use Jenkins interface, two shell script files are introduced. These are `kedi.sh` and `build.sh`. The idea is that Jenkins downloads these two files with the rest of the repository and then calls `kedi.sh` to start the process. Then, `kedi.sh` runs `build.sh` in a container where the magic happens.
 
 ### `kedi.sh`
 This file starts a new Docker instance and mounts working directory to this instance. Before this, it creates a random name for the Docker instance and it uses this name to remove the instance after the building process is done. This way the build is always done in a fresh environment. Other than that, it just calls the build script, `build.sh`.
@@ -59,7 +59,7 @@ This file should contain what is necessary to build your script in a fresh (so f
 > echo "Success?"
 >
 
-This file is quite straightforward. First it downloads SDK from google and unzips it. Then it installs platform tools and build tools (those funny while loops are there to accept license agreements) and then it starts building and testing processes. Instrumented tests are not done in this script as this text is written. So, better check the most recent build script from the given sample project repositories.
+This file is quite straightforward. It first downloads some packages from package manager, then it downloads SDK from google and unzips it. After it installs platform tools and build tools (those funny while loops are there to accept license agreements for you) and then it starts building and testing processes. Instrumented tests are not done in this script as this text is written. So, better check the most recent build script from the given sample project repositories.
 
 export commands are really important. Without the `LC_CTYPE` variable you will get some encoding errors during the process. The `ANDROID_HOME` variable tells gradle where the SDK is located.
 
