@@ -1,5 +1,3 @@
-# GitHub Radiator
-
 GitHub radiator is a simple JavaScript application that shows statistics about given GitHub repositories. These statistics are;
 * Number of commits done last month
 * Number of commits done last week
