@@ -5,7 +5,7 @@
 * Github
 * Jenkins Installation
   * [New Android Project](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Jenkins-Configuration-for-Android)
-  * Configuring for iOS
+  * New iOS Project
   * Webhooks
 * Tests
   * Unit testing in Android Studio
