@@ -4,6 +4,8 @@
   * X Code
 * Github
 * Jenkins Installation
+  * [Configuring for Android](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Jenkins-Configuration-for-Android)
+  * Configuring for iOS
 * Tests
   * Unit testing in Android Studio
   * Unit testing in X Code
