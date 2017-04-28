@@ -4,8 +4,8 @@
   * X Code
 * Github
 * Jenkins Installation
-  * [New Android Project](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Jenkins-Configuration-for-Android)
-  * New iOS Project
+  * [New Android project](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/New-Android-project)
+  * New iOS project
   * Webhooks
 * Tests
   * Unit testing in Android Studio
