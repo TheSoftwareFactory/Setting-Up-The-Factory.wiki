@@ -15,6 +15,6 @@ GitHub radiator is a simple JavaScript application that shows statistics about g
 ## Some known issues
 
 * An entry on the radiator might disappear right after a commit. It will come back after some seconds :)
-* Default font is Comic Sans and this is an intentional decision.
+* Default font is Comic Sans and it is intentional.
 
 ![](http://files.explosm.net/comics/Dave/comicsans2.png)
