@@ -6,7 +6,7 @@
 * Jenkins Installation
   * [Installation on Ubuntu](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Installing-Jenkins-on-Ubuntu)
   * [New Android project](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/New-Android-project-with-Jenkins)
-  * New iOS project
+  * [New iOS project](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/New-iOS-project)
   * [Webhooks](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Webhooks)
 * Tests
   * Unit testing in Android Studio
