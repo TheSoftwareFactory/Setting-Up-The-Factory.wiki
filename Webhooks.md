@@ -30,7 +30,7 @@ Because our Jenkins was running on localhost, we set up [ngrok](https://ngrok.co
 ngrok http 8080
 ```
 
-Ngrok will give a forwarding address, which then can be used for the webhook in the Jenkins. It can be set in Manage Jenkins -> GitHub Pull Request Builder -> Jenkins URL override.
+Ngrok will give a forwarding address, which then can be used for the webhook in the Jenkins. It can be set in _Manage Jenkins_ → _GitHub Pull Request Builder_ → _Jenkins URL override_.
 
 
 [[https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/Jenkins-iOS/Webhook1.png|alt=Configuration]]
