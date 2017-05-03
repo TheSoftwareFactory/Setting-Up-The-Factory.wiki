@@ -1,1 +1,1 @@
-For Setting up Android Studio, you should have the downloaded Android studio. Then you should follow the simple steps for installation of Android Studio. You can follow the steps from [this](https://developer.android.com/studio/install.html) link.
+For Setting up Android Studio, you should have [downloaded Android Studio](https://developer.android.com/studio/index.html). Then you should follow the simple steps for installation of Android Studio. You can follow the steps from [this](https://developer.android.com/studio/install.html) link.
