@@ -1,7 +1,7 @@
 ## The Pipeline
 * IDE Setup
   * [Android Studio](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Setting-up-Android-Studio)
-  * X Code
+  * [X Code](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Setting-up-Xcode)
 * Github
 * Jenkins Installation
   * [Installation on Ubuntu](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Installing-Jenkins-on-Ubuntu)
