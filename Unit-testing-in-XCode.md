@@ -16,7 +16,7 @@ Once the class has been created, since it inherits from XCTestCase, two methods 
 
 A good practice in TDD (Test-Driven Development) is to create the SUT in setUp() and release it in tearDown(), to ensure a clean state for every test. The latter, is, unfortunately, still not practiced by all developers. Please refer to http://qualitycoding.org/teardown/ to know more about it. To create unit tests, one must write functions/methods that begin with the word "test". Therefore all of these are methods the IDE is going to recognize as test methods and that thus are going to be run when executing tests: func test(), func testExample(), func testingAnything(), etc.
 
-[[https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/UnitTestsXCode/UnitXcode5.png]]
+[[https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/UnitTestsXCode/UnitXcodeTests.png]]
 
 To write a Unit test, the SUT should be declared in the class scope. It should be initialized in setUp(), and released in TearDown(). Inside the test method, SUT's methods and instances are accessed to ensure that its methods produce the expected outcome. This is done through assertion methods like XCAssertTrue(expression:Bool), XCAssertFalse(expression:Bool), XCTAssertEqual(expression1: [Equatable], expression2: [Equatable]), XCAssertNil(expression: Any?), etc. A string can also be passed as an additional parameter in all these XCAssert functions to print a message in case the test fails. An example of a real implementation can be found below:
 
