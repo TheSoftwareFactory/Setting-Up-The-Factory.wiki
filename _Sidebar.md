@@ -10,9 +10,9 @@
   * [Webhooks](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Webhooks)
 * Tests
   * Unit testing in Android Studio
-  * Unit testing in XCode
+  * [Unit testing in XCode](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Unit-testing-in-XCode)
   * Instrument testing in Android Studio
-  * Instrument testing in XCode
+  * [Instrument testing in XCode](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Instrument-testing-in-XCode)
   * Integrating test reports into Jenkins
 
 ## Radiators
