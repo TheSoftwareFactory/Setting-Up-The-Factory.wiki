@@ -1,4 +1,4 @@
-Extensive Unit tests have been done to ensure quality. Unit tests are supported in the native IDE for iOS: Xcode. To setup Unit tests in Xcode, one should go to Xcode Test Navigator, and click on the "+" sign, and then on "New Unit Test Target..." or "New UI Test Target...". 
+Extensive Unit tests have been done to ensure quality. Unit tests are supported in the native IDE for iOS: Xcode. To setup Unit tests in Xcode, one should go to Xcode Test Navigator, and click on the "+" sign, and then on "New Unit Test Target...".
 
 [[https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/UnitTestsXCode/UnitXcode1.png]]
 
@@ -8,9 +8,15 @@ Then, one should name the test file, choose its specifications, and click "Ok".
 
 Now the first thing to be done before writing any test methods is to write @testable import <NAME_OF_THE_PROJECT>, which in this case would be: @testable import MazeRunner. This allows the test class, which is in a different module, to import all classes from the target specified in <NAME_OF_THE_PROJECT>, and therefore import all project's classes.
 
+[[https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/UnitTestsXCode/UnitXcode3.png]]
+
 Once the class has been created, since it inherits from XCTestCase, two methods are automatically inherited: override func setUp() and override func tearDown(). These methods are meant for initialization and destruction of any instances used in tests, the SUT (System Under Test). This means that any test will call setUp() before calling its own methods and call tearDown() after its own execution. Therefore, these methods would be similar to a constructor and destructor if single test methods were classes.
 
+[[https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/UnitTestsXCode/UnitXcode4.png]]
+
 A good practice in TDD (Test-Driven Development) is to create the SUT in setUp() and release it in tearDown(), to ensure a clean state for every test. The latter, is, unfortunately, still not practiced by all developers. Please refer to http://qualitycoding.org/teardown/ to know more about it. To create unit tests, one must write functions/methods that begin with the word "test". Therefore all of these are methods the IDE is going to recognize as test methods and that thus are going to be run when executing tests: func test(), func testExample(), func testingAnything(), etc.
+
+[[https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/UnitTestsXCode/UnitXcode5.png]]
 
 To write a Unit test, the SUT should be declared in the class scope. It should be initialized in setUp(), and released in TearDown(). Inside the test method, SUT's methods and instances are accessed to ensure that its methods produce the expected outcome. This is done through assertion methods like XCAssertTrue(expression:Bool), XCAssertFalse(expression:Bool), XCTAssertEqual(expression1: [Equatable], expression2: [Equatable]), XCAssertNil(expression: Any?), etc. A string can also be passed as an additional parameter in all these XCAssert functions to print a message in case the test fails. An example of a real implementation can be found below:
 
