@@ -20,7 +20,19 @@ A good practice in TDD (Test-Driven Development) is to create the SUT in setUp()
 
 To write a Unit test, the SUT should be declared in the class scope. It should be initialized in setUp(), and released in TearDown(). Inside the test method, SUT's methods and instances are accessed to ensure that its methods produce the expected outcome. This is done through assertion methods like XCAssertTrue(expression:Bool), XCAssertFalse(expression:Bool), XCTAssertEqual(expression1: [Equatable], expression2: [Equatable]), XCAssertNil(expression: Any?), etc. A string can also be passed as an additional parameter in all these XCAssert functions to print a message in case the test fails. An example of a real implementation can be found below:
 
+[[https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/UnitTestsXCode/UnitXcodeAssert.png]]
 
 Unit tests have still somewhat of a limited scope, and for this reason, workarounds like Mock objects or Studs are used. It is important to mention that both Unit and UI test methods should be independently from others, so that a failure in one test cannot cause another test to fail. In this way, developing tests to be independent, one can ensure that a failure of a test is related to only a single hypothesis, i.e, a SUT's specific method or variable is wrong.
 
-Finally, to run a single test, press on the play button next to its name. To run all tests in the project, press Cmd+U or press the "Run button" (Play symbol) on the top left corner, and a menu will open. Select "Test" (Hammer symbol) and click on it. Tests will then run. If a test succeeds, it will get a green checkmark. Otherwise, a red X will appear next to it, indicating it failed. If all of them pass, the overall test suite succeeded, and a "Tests succeeded" figure will appear. If at least one of them fail, the overall test suite failed and a "Tests failed" will appear.
+Finally, to run a single test, press on the play button next to its name. To run all tests in the project, press Cmd+U or press the "Run button" (Play symbol) on the top left corner, and a menu will open. Select "Test" (Screwdriver symbol) and click on it.
+
+[[https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/UnitTestsXCode/UnitXcodeScrewdriver.png]]
+
+ Tests will then run. If a test succeeds, it will get a green checkmark. Otherwise, a red X will appear next to it, indicating it failed. If all of them pass, the overall test suite succeeded, and a "Tests succeeded" figure will appear. 
+
+[[https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/UnitTestsXCode/UnitXcodeSuc.png]]
+
+If at least one of them fail, the overall test suite failed and a "Tests failed" will appear.
+
+[[https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/UnitTestsXCode/UnitXcodeFail.png]]
+
