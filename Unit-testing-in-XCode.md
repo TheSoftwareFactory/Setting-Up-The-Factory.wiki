@@ -1,7 +1,7 @@
 Extensive Unit tests have been done to ensure quality. Unit tests are supported in the native IDE for iOS: Xcode. To setup Unit tests in Xcode, one should go to Xcode Test Navigator, and click on the "+" sign, and then on "New Unit Test Target..." or "New UI Test Target...". 
 
-
 Then, one should name the test file, choose its specifications, and click "Ok".
+
 
 Now the first thing to be done before writing any test methods is to write @testable import <NAME_OF_THE_PROJECT>, which in this case would be: @testable import MazeRunner. This allows the test class, which is in a different module, to import all classes from the target specified in <NAME_OF_THE_PROJECT>, and therefore import all project's classes.
 
