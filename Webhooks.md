@@ -27,7 +27,7 @@ For the Github pull request plugin to work, a webhook is needed.
 Because our Jenkins was running on localhost, we set up [ngrok](https://ngrok.com/) to test the pull request. Ngrok is a forwarding service, which can be used to bind local addresses to a public address. Ngrok can be run with the following command in terminal.
 
 ```sh
-ngrok http 8080
+./ngrok http 8080
 ```
 
 Ngrok will give a forwarding address, which then can be used for the webhook in the Jenkins. It can be set in _Manage Jenkins_ → _GitHub Pull Request Builder_ → _Jenkins URL override_.
