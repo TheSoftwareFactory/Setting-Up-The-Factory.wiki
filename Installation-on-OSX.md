@@ -1,8 +1,11 @@
 Jenkins Mac OSX package can be downloaded from https://jenkins.io/. Once the installation is complete the browser opens http://localhost:8080, home of Jenkins.
 
-One of the key steps to follow after Jenkins is successfully installed is to set up Jenkins User and promote it to admin and also adding it to developer group. 
+One of the key steps to follow after Jenkins is successfully installed is to set up Jenkins User and promote it to admin and also adding it to developer group. Follow the following steps: 
 
 ### To add Jenkins user to admin:  
     sudo dseditgroup -o edit -a jenkins -t user admin
 ### To add Jenkins user to developer group:  
     sudo dscl . append /Groups/_developer GroupMembership jenkins
+### To make Jenkins user login automatically when computer restarts:
+
+![![setting up jenkins 1](Setting-Up-The-Factory/Images/Jenkins-iOS/setup jenkins OSX 1.png)
