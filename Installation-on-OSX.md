@@ -15,5 +15,11 @@ Then select the Jenkins user from the list of users on the left side of the page
 
 <img src="https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/Jenkins-iOS/setupjenkinsOSX_2.png"  height="300" width="600">
 
+Select **Reset Password** to set a password of your preference for Jenkins.
+
+Then click **Login Option** and in **Automatic Login** set **Jenkins** like shown in the picture below. 
+<img src="https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/Jenkins-iOS/setupjenkinsOSX_3.png"  height="300">
+
+
 
 
