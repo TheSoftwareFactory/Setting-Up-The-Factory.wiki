@@ -5,7 +5,8 @@
 * [Github](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Github)
 * Jenkins Installation
   * [Installation on Ubuntu](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Installing-Jenkins-on-Ubuntu)
-  * [Installation on OSX] (https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Installation-on-OSX)
+  * [Installation on OSX](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Installing-Jenkins-on-Ubuntu)
+
   * [New Android project](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/New-Android-project-with-Jenkins)
   * [New iOS project](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/New-iOS-project)
   * [Webhooks](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Webhooks)
