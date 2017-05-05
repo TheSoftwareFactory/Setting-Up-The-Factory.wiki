@@ -8,4 +8,4 @@ One of the key steps to follow after Jenkins is successfully installed is to set
     sudo dscl . append /Groups/_developer GroupMembership jenkins
 ### To make Jenkins user login automatically when computer restarts:
 
-[[https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/Jenkins-iOS/setup jenkinsOSX_1.png]]
+[[https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/Jenkins-iOS/setupjenkinsOSX_1.png]]
