@@ -9,11 +9,11 @@ One of the key steps to follow after Jenkins is successfully installed is to set
 ### To make Jenkins user login automatically when computer restarts:
 On _System Preferences -> User & Groups_ , click on the lock sign found on the bottom left of the page. Enter your credentials for the current user account that is being used.
 
-<img src="https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/Jenkins-iOS/setupjenkinsOSX_1.png" align="centre" height="300" >
+<img src="https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/Jenkins-iOS/setupjenkinsOSX_1.png"  height="300" >
 
 Then select the Jenkins user from the list of users on the left side of the page. If you see an empty user, right click it and select **Advanced Options**. You can set **Full Name** of user as **Jenkins**. 
 
-<img src="https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/Jenkins-iOS/setupjenkinsOSX_2.png" align="centre" height="300" >
+<img src="https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/Jenkins-iOS/setupjenkinsOSX_2.png"  height="300" width="400">
 
 
 
