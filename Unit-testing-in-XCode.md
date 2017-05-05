@@ -12,7 +12,7 @@ Now the first thing to be done before writing any test methods is to write @test
 
 Once the class has been created, since it inherits from XCTestCase, two methods are automatically inherited: override func setUp() and override func tearDown(). These methods are meant for initialization and destruction of any instances used in tests, the SUT (System Under Test). This means that any test will call setUp() before calling its own methods and call tearDown() after its own execution. Therefore, these methods would be similar to a constructor and destructor if single test methods were classes.
 
-[[https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/UnitTestsXCode/UnitXcode4.png]]
+[[https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/UnitTestsXCode/UnitXcodeSetupTeardown.png]]
 
 A good practice in TDD (Test-Driven Development) is to create the SUT in setUp() and release it in tearDown(), to ensure a clean state for every test. The latter, is, unfortunately, still not practiced by all developers. Please refer to http://qualitycoding.org/teardown/ to know more about it. To create unit tests, one must write functions/methods that begin with the word "test". Therefore all of these are methods the IDE is going to recognize as test methods and that thus are going to be run when executing tests: func test(), func testExample(), func testingAnything(), etc.
 
@@ -35,4 +35,3 @@ Finally, to run a single test, press on the play button next to its name. To run
 If at least one of them fail, the overall test suite failed and a "Tests failed" will appear.
 
 [[https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/UnitTestsXCode/UnitXcodeFail.png]]
-
