@@ -10,7 +10,7 @@
   * [New iOS project](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/New-iOS-project)
   * [Webhooks](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Webhooks)
 * Tests
-  * [Unit testing in Android Studio](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Unit-testing-in-Android)
+  * [UI testing in Android Studio](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/UI-testing-in-Android)
   * [Unit testing in XCode](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Unit-testing-in-XCode)
   * Instrument testing in Android Studio
   * [Instrument testing in XCode](https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/wiki/Instrument-testing-in-XCode)
