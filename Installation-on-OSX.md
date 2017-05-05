@@ -13,5 +13,7 @@ On _System Preferences -> User & Groups_ , click on the lock sign found on the b
 
 Then select the Jenkins user from the list of users on the left side of the page. If you see an empty user, right click it and select **Advanced Options**. You can set **Full Name** of user as **Jenkins**. 
 
+<img src="https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/Jenkins-iOS/setupjenkinsOSX_2.png" align="centre" height="300" >
+
 
 
