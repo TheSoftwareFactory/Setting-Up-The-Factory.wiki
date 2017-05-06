@@ -17,10 +17,14 @@ Then select the Jenkins user from the list of users on the left side of the page
 
 Select **Reset Password** to set a password of your preference for Jenkins.
 
-Then click **Login Option** and in **Automatic Login** set **Jenkins** like shown in the picture below. This option does not seem to be possible while FileVault is on. On _System Preferences -> Security & Privacy_, select **FileVault** and **Turn off FileVault**. It may quite some time for this process to complete. When the process completes, try again to complete this step. Enter the password for **Jenkins** user and restart the computer. Upon start up, it will automatically log in as OSX **Jenkins** user.
+Then click **Login Option** and in **Automatic Login** set **Jenkins** like shown in the picture below. This option does not seem to be possible while FileVault is on. On _System Preferences -> Security & Privacy_, select **FileVault** and **Turn off FileVault**. It may quite some time for this process to complete. When the process completes, try again to complete this step. Enter the password for **Jenkins** user and restart the computer. Upon startup, it will automatically log in as OSX **Jenkins** user.
  
 <img src="https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/Jenkins-iOS/setupjenkinsOSX_3.png" >
 
+
+Once you have logged in as Jenkins, there are many possibilities to customize the account. An example is to have Jenkins Dashboard open when the computer is restarted. To set this, open **Safari** and goto _Safari->Preferences->General_. In **Safari opens with**, select **A new window** and set **Homepage** to **http://localhost:8080/**. 
+
+Then browser has to be open at startup. To set this goto _System Preferences->User & Groups->Jenkins->Login Items_ then add **Application/Safari.aap**.
 
 
 
