@@ -32,7 +32,6 @@ Then browser has to be open at startup. To set this goto _System Preferences->Us
 
 ### GUI Applications and Jenkins
 Jenkins isn't tied to a specific user as it runs as Daemon and for this reason it is unable to run GUI applications. So we need to change Jenkins to run as **Launch Agent** which runs in the background on behalf of a user. Following steps are necessary for this process:
-
 **unload Jenkins as Daemon**
     sudo launchctl unload /Library/LaunchDaemons/org.jenkins-ci.plist 
 **move .plist file to LaunchAgents folder**
