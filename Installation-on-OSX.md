@@ -17,9 +17,11 @@ Then select the Jenkins user from the list of users on the left side of the page
 
 Select **Reset Password** to set a password of your preference for Jenkins.
 
-Then click **Login Option** and in **Automatic Login** set **Jenkins** like shown in the picture below.
+Then click **Login Option** and in **Automatic Login** set **Jenkins** like shown in the picture below. This option does not seem to be possible while FileVault is on. On _System Preferences -> Security & Privacy_, select **FileVault** and **Turn off FileVault**. It may quite some time for this process to complete. When the process completes, try again to complete this step. Enter the password for **Jenkins** user and restart the computer. Upon start up, it will automatically log in as OSX **Jenkins** user.
  
 <img src="https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/Jenkins-iOS/setupjenkinsOSX_3.png" >
+
+
 
 
 
