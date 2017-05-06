@@ -52,6 +52,10 @@ _Different version of Xcode has different issues and should be checked according
 
     Press esc and type :wq
 
+**Reload Launch Agent to restart Jenkins**
+
+    sudo launchctl load /Library/LaunchAgents/org.jenkins-ci.plist
+
     
 
 
