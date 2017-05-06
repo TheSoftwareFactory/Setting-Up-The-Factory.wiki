@@ -56,6 +56,8 @@ _Different version of Xcode has different issues and should be checked according
 
     sudo launchctl load /Library/LaunchAgents/org.jenkins-ci.plist
 
+_Follow this link more tutorials and debugging steps in case of errors http://www.cimgf.com/2015/05/26/setting-up-jenkins-ci-on-a-mac-2/_
+
     
 
 
