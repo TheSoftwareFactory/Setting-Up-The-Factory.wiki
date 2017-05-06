@@ -24,7 +24,11 @@ Then click **Login Option** and in **Automatic Login** set **Jenkins** like show
 
 Once you have logged in as Jenkins, there are many possibilities to customize the account. An example is to have Jenkins Dashboard open when the computer is restarted. To set this, open **Safari** and goto _Safari->Preferences->General_. In **Safari opens with**, select **A new window** and set **Homepage** to **http://localhost:8080/**. 
 
+<img src="https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/Jenkins-iOS/setupjenkinsOSX_4.png" >
+
 Then browser has to be open at startup. To set this goto _System Preferences->User & Groups->Jenkins->Login Items_ then click on add sign at the bottom and add **Safari.app** from **Applications**
+
+<img src="https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/Jenkins-iOS/setupjenkinsOSX_5.png" >
 
 
 
