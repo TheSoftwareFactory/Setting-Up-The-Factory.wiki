@@ -30,6 +30,23 @@ Then browser has to be open at startup. To set this goto _System Preferences->Us
 
 <img src="https://github.com/TheSoftwareFactory/Setting-Up-The-Factory/blob/master/Images/Jenkins-iOS/setupjenkinsOSX_5.png" >
 
+###GUI Applications and Jenkins
+Jenkins isn't tied to a specific user as it runs as Daemon and for this reason it is unable to run GUI applications. So we need to change Jenkins to run as **Launch Agent** which runs in the background on behalf of a user. Following steps are necessary for this process:
+
+**unload Jenkins as Daemon**
+    sudo launchctl unload /Library/LaunchDaemons/org.jenkins-ci.plist 
+**move .plist file to LaunchAgents folder**
+    sudo mv /Library/LaunchDaemons/org.jenkins-ci.plist /Library/LaunchAgents/
+**Remove SessionCreate key-value pair to resolve Jenkins issue with iOS simulator**
+    sudo vim /Library/LaunchAgents/org.jenkins-ci.plist
+_Remove the line_
+    <key>SessionCreate</key
+    <true />
+To Save the file
+    Press _esc_ and :wq
+
+    
+
 
 
 
