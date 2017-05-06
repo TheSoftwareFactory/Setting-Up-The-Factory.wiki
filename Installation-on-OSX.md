@@ -46,7 +46,8 @@ Jenkins isn't tied to a specific user as it runs as Daemon and for this reason i
 
     <key>SessionCreate</key
     <true />
-_Different version of Xcode has different issues. Xcode 8 is the version we have used._
+_Different version of Xcode has different issues and should be checked accordingly. Xcode 8 is the version that we have used._
+
 **Then Save the file**    
 
     Press esc and type :wq
